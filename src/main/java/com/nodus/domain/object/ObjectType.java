@@ -2,7 +2,8 @@ package com.nodus.domain.object;
 
 public enum ObjectType {
     BLOB("blob"),
-    TREE("tree");
+    TREE("tree"),
+    COMMIT("commit");
 
     private final String serializedName;
 

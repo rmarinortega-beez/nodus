@@ -1,6 +1,7 @@
 package com.nodus.infrastructure.adapters.in.cli;
 
 import com.nodus.infrastructure.adapters.in.cli.add.AddCommand;
+import com.nodus.infrastructure.adapters.in.cli.commit.CommitCommand;
 import com.nodus.infrastructure.adapters.in.cli.init.InitCommand;
 import com.nodus.infrastructure.adapters.in.cli.index.IndexCommand;
 import com.nodus.infrastructure.adapters.in.cli.object.ObjectCommand;
@@ -16,6 +17,7 @@ import picocli.CommandLine.Spec;
         mixinStandardHelpOptions = true,
         subcommands = {
                 AddCommand.class,
+                CommitCommand.class,
                 InitCommand.class,
                 IndexCommand.class,
                 ObjectCommand.class,
